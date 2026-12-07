@@ -1,0 +1,15 @@
+{
+	"fixed": {
+		"file_version": "0.1.0"
+	},
+	"info": {
+		"0000": {
+			"ProductVersion": "0.1.0",
+			"CompanyName": "Bubu Desktop",
+			"FileDescription": "提供陪伴、日志、日报和提醒的桌面宠物",
+			"LegalCopyright": "Copyright 2026 Bubu Desktop",
+			"ProductName": "一二桌面宠物",
+			"Comments": "Bubu desktop pet for macOS and Windows"
+		}
+	}
+}

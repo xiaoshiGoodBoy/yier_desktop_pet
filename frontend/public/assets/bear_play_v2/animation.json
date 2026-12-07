@@ -1,0 +1,28 @@
+{
+  "frameWidth": 240,
+  "frameHeight": 240,
+  "frames": 18,
+  "fps": 11.11111111111111,
+  "durations": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+  ],
+  "loop": false,
+  "file": "/assets/bear_play_v2/spritesheet.png"
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一二</title><link rel="stylesheet" href="/pet.css"></head>
+<body>
+  <main class="pet-window">
+    <div class="pet-toolbar"><span class="drag-hint">一二陪伴中</span><button id="hidePet" title="隐藏宠物">−</button><a href="/" target="_blank" title="打开管理页">⌘</a></div>
+    <section class="pet-stage-mini" id="petStage">
+      <div class="halo"></div><div class="ground-shadow" id="groundShadow"></div><div class="pet-effects" id="petEffects" aria-hidden="true"></div>
+      <div class="bear-perspective" id="bearPerspective"><div class="bear-motion" id="bearMotion" role="button" tabindex="0" aria-label="点击让一二坐下或站起">
+        <canvas class="bear-canvas" id="bearCanvas" width="240" height="240" aria-hidden="true"></canvas><span class="sleep-mark" aria-hidden="true">zZ</span>
+      </div></div>
+      <div class="bubble" id="petBubble">点击我，可以坐下或站起来哦。</div><div class="pet-name">一二 <span id="petMood">站立中</span></div>
+    </section>
+    <nav class="pet-actions"><button data-action="play">◌<small>玩耍</small></button><button data-action="feed">◒<small>投喂</small></button><button data-action="pet">♡<small>摸摸</small></button><button data-action="rest">☾<small>休息</small></button><button id="openPetChat" type="button">✦<small>聊天</small></button><button class="reminder-action" id="openQuickReminder" type="button">◷<small>提醒</small></button></nav>
+    <div class="pet-reminder" id="reminder"><span class="reminder-symbol">✦</span><div class="reminder-copy"><strong id="reminderTitle">今日日报</strong><p id="reminderText">今天还没有写日报</p></div><span class="unread-count" id="unreadCount" hidden></span><button id="markReminderRead" type="button" hidden>已读</button><a id="reminderJournalLink" href="/" target="_blank">去记录</a></div>
+  </main>
+  <dialog class="quick-reminder-dialog" id="quickReminderDialog"><form id="quickReminderForm"><div class="quick-reminder-head"><div><small>快速记录</small><strong>新增事件提醒</strong></div><button type="button" id="closeQuickReminder" aria-label="关闭">×</button></div><label>事件名称<input id="quickReminderTitle" maxlength="48" placeholder="比如：参加会议" required></label><div class="quick-presets" aria-label="快捷时间"><button type="button" data-reminder-minutes="10">10 分钟</button><button type="button" data-reminder-minutes="30" class="active">30 分钟</button><button type="button" data-reminder-minutes="60">1 小时</button></div><div class="quick-time-grid"><label>日期<input id="quickReminderDate" type="date" required></label><label>时间<input id="quickReminderTime" type="time" required></label></div><label>备注<input id="quickReminderNote" maxlength="120" placeholder="地点或准备事项（可选）"></label><div class="quick-reminder-actions"><button type="button" id="cancelQuickReminder">取消</button><button type="submit">保存提醒</button></div></form></dialog>
+  <dialog class="pet-chat-dialog" id="petChatDialog"><div class="pet-chat-head"><div><small id="petChatModel">一二聊天</small><strong>和一二说说话</strong></div><div class="pet-chat-tools"><button type="button" id="clearPetChat">清空</button><button type="button" id="closePetChat" aria-label="关闭">×</button></div></div><div class="pet-chat-messages" id="petChatMessages"></div><p class="pet-chat-status" id="petChatStatus"></p><p class="pet-chat-error" id="petChatError"></p><form class="pet-chat-form" id="petChatForm"><input id="petChatInput" maxlength="500" placeholder="今天想聊些什么？" autocomplete="off" required><button type="button" id="stopPetChat" hidden>停止</button><button type="submit" id="sendPetChat">发送</button></form></dialog>
+  <script src="/pet.js"></script><script type="module" src="/src/native.ts"></script>
+</body></html>

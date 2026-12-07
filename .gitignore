@@ -1,0 +1,6 @@
+.DS_Store
+bin/
+backups/
+frontend/dist/
+frontend/bindings/
+frontend/node_modules/

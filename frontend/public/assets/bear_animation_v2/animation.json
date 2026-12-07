@@ -1,0 +1,42 @@
+{
+  "frameWidth": 240,
+  "frameHeight": 240,
+  "sequences": {
+    "idle": {
+      "file": "/assets/bear_animation_v2/idle.png",
+      "frames": 24,
+      "fps": 24,
+      "loop": true
+    },
+    "sit": {
+      "file": "/assets/bear_animation_v2/sit.png",
+      "frames": 18,
+      "fps": 24,
+      "loop": false
+    },
+    "sitting": {
+      "file": "/assets/bear_animation_v2/sitting.png",
+      "frames": 24,
+      "fps": 24,
+      "loop": true
+    },
+    "stand": {
+      "file": "/assets/bear_animation_v2/stand.png",
+      "frames": 18,
+      "fps": 24,
+      "loop": false
+    },
+    "play": {
+      "file": "/assets/bear_animation_v2/play.png",
+      "frames": 51,
+      "fps": 20,
+      "loop": false
+    },
+    "feed": {
+      "file": "/assets/bear_animation_v2/feed.png",
+      "frames": 53,
+      "fps": 20,
+      "loop": false
+    }
+  }
+}

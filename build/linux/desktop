@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=一二桌面宠物
+Comment=提供陪伴、日志、日报和提醒的桌面宠物
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/BubuDesktopPet %u
+Terminal=false
+Type=Application
+Icon=BubuDesktopPet
+Categories=Utility;
+StartupWMClass=BubuDesktopPet
+
+ 

@@ -1,0 +1,22 @@
+{
+  "canvas": { "width": 1026, "height": 1444 },
+  "source": "codex-clipboard-1344a1f0-9757-4f8a-9373-69c8c3c395db.png",
+  "coordinateSystem": "source-canvas pixels, origin at top-left",
+  "parts": [
+    { "name": "head", "file": "01_head.png", "pivot": [510, 835], "status": "extracted" },
+    { "name": "body", "file": "02_body.png", "pivot": [510, 870], "status": "extracted-needs-inpainting" },
+    { "name": "left_arm", "file": "03_left_arm.png", "pivot": [255, 865], "status": "extracted-needs-joint-fill" },
+    { "name": "right_arm", "file": "04_right_arm.png", "pivot": [785, 865], "status": "extracted-needs-joint-fill" },
+    { "name": "left_leg", "file": "05_left_leg.png", "pivot": [390, 1160], "status": "extracted-needs-joint-fill" },
+    { "name": "right_leg", "file": "06_right_leg.png", "pivot": [640, 1160], "status": "extracted-needs-joint-fill" },
+    { "name": "left_ear", "file": "07_left_ear.png", "pivot": [235, 205], "status": "extracted" },
+    { "name": "right_ear", "file": "08_right_ear.png", "pivot": [805, 220], "status": "extracted" },
+    { "name": "left_eye", "file": "09_left_eye.png", "pivot": [204, 620], "status": "extracted" },
+    { "name": "right_eye", "file": "10_right_eye.png", "pivot": [553, 624], "status": "extracted" },
+    { "name": "left_cheek", "file": "11_left_cheek.png", "pivot": [118, 720], "status": "source-clipped" },
+    { "name": "right_cheek", "file": "12_right_cheek.png", "pivot": [680, 730], "status": "extracted" },
+    { "name": "mouth", "file": "13_mouth.png", "pivot": [376, 646], "status": "extracted" },
+    { "name": "bow", "file": "14_bow.png", "pivot": [408, 870], "status": "extracted" },
+    { "name": "shadow", "file": "15_shadow.png", "pivot": [515, 1330], "status": "extracted" }
+  ]
+}

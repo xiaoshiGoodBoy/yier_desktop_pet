@@ -1,0 +1,8 @@
+{
+  "frameWidth": 240,
+  "frameHeight": 240,
+  "frames": 12,
+  "fps": 20,
+  "loop": true,
+  "file": "/assets/bear_run_v1/run-spritesheet.png"
+}
